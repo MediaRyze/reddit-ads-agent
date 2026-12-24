@@ -1,17 +1,17 @@
 {
-  "name": "reddit-ads-audit-optimizer",
-  "displayName": "Reddit Ads Audit & Optimizer - GetRyze",
-  "version": "1.0.0",
+  "name": "reddit-ads-agent",
+  "displayName": "Reddit Ads Agent - GetRyze",
+  "version": "1.0.1",
   "description": "Reddit Ads audit and analysis from your own account data. Reviews Reddit Ads campaigns, communities, placements and creatives, and shows where Reddit Ads spend brought no results. Prepares a ranked Reddit Ads fix list, community and keyword options, ad text drafts, a comment review and a test plan. Works with Reddit Ads data from an MCP connector that you choose, or with Reddit Ads reports you export. Any change to a Reddit Ads account and any public reply needs your approval.",
   "author": {
     "name": "MediaRyze",
     "url": "https://github.com/MediaRyze"
   },
-  "homepage": "https://github.com/MediaRyze/reddit-ads-audit-optimizer",
-  "repository": "https://github.com/MediaRyze/reddit-ads-audit-optimizer",
-  "privacyPolicyUrl": "https://github.com/MediaRyze/reddit-ads-audit-optimizer/blob/main/PRIVACY.md",
-  "supportUrl": "https://github.com/MediaRyze/reddit-ads-audit-optimizer/issues",
-  "documentationUrl": "https://github.com/MediaRyze/reddit-ads-audit-optimizer#readme",
+  "homepage": "https://github.com/MediaRyze/reddit-ads-agent",
+  "repository": "https://github.com/MediaRyze/reddit-ads-agent",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/reddit-ads-agent/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/reddit-ads-agent/issues",
+  "documentationUrl": "https://github.com/MediaRyze/reddit-ads-agent#readme",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [

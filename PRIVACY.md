@@ -2,7 +2,7 @@
 
 ## The plugin itself
 
-Reddit Ads Audit & Optimizer is a set of text instructions. It has no scripts, no hooks, no tracking and no connector of its own. It collects nothing, stores nothing and sends nothing on its own.
+Reddit Ads Agent is a set of text instructions. It has no scripts, no hooks, no tracking and no connector of its own. It collects nothing, stores nothing and sends nothing on its own.
 
 ## Connectors you add
 

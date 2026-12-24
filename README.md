@@ -1,8 +1,8 @@
-# Reddit Ads Audit & Optimizer
+# Reddit Ads Agent
 
 See where your Reddit Ads spend goes and what to look at first. Your AI assistant checks the account, proposes communities and keywords, drafts ads in plain language, sorts comments, compares placements and plans one clean test. Answers show the numbers and the dates, and say what was not checked.
 
-Here "Optimizer" means suggestions and drafts that you decide on. It does not run by itself, does not watch your account and changes nothing without your yes.
+Here "Agent" means that the assistant takes one Reddit Ads task from your question to a list or draft that you decide on. It does not run by itself, does not watch your account and changes nothing without your yes.
 
 This plugin is independent of Reddit. Reddit does not make, sponsor or endorse it.
 
