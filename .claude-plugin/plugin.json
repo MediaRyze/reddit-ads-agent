@@ -1,7 +1,7 @@
 {
   "name": "reddit-ads-agent",
   "displayName": "Reddit Ads Agent - GetRyze",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Reddit Ads audit and analysis from your own account data. Reviews Reddit Ads campaigns, communities, placements and creatives, and shows where Reddit Ads spend brought no results. Prepares a ranked Reddit Ads fix list, community and keyword options, ad text drafts, a comment review and a test plan. Works with Reddit Ads data from an MCP connector that you choose, or with Reddit Ads reports you export. Any change to a Reddit Ads account and any public reply needs your approval.",
   "author": {
     "name": "MediaRyze",

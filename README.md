@@ -15,6 +15,10 @@ This plugin is independent of Reddit. Reddit does not make, sponsor or endorse i
    - **Files:** or download reports from Reddit Ads as CSV and add them to the chat, or paste the comments. No connector is needed.
 3. Ask one of the questions below. If something is missing, the skill asks for it.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Audit my Reddit ads and show what to fix first."
